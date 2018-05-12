@@ -30,7 +30,9 @@ The robotic arm structure was developed by Takdanai Tantiyartyanontha. The struc
 
 **External Power Supply**
 
-The external power supply used to powered the motors 
+The external power supply used to powered the motors at 4.5V was the Philmore Multi-Voltage Regulated DC Power Supply: MW122A.
+
+![](https://images-na.ssl-images-amazon.com/images/I/411aE6k2VBL.jpg)
 
 **Arduino UNO**
 
