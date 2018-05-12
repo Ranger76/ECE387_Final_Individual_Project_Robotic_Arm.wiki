@@ -24,11 +24,13 @@ The continuous servo motor used to control the rotation of the base platform of 
 
 **Robotic Arm Structure**
 
+The robotic arm structure was developed by Takdanai Tantiyartyanontha. The structure was constructed from foam board, cardboard and duct tape. Everything made using the white foam board can be rotated around the base. The brown cardboard platform is fixed to the table surface with duct tape. The servo motors are embedded into the structure and act like joints where portion of the arm can pivot about.
 
+![](https://github.com/Ranger76/ECE387_Final_Individual_Project_Robotic_Arm/blob/master/IMG_4243.jpg?raw=true)
 
 **External Power Supply**
 
-
+The external power supply used to powered the motors 
 
 **Arduino UNO**
 
