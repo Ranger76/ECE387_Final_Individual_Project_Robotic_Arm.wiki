@@ -2,7 +2,9 @@
 
 **Flex Sensors**
 
+The flex sensors used in the "glove" module was the SPECTRA SYMBOFLEX SENSOR 4.5".
 
+![](https://images-na.ssl-images-amazon.com/images/I/21lFkCpONNL.jpg)
 
 **Standard Servo Motor**
 
@@ -36,3 +38,6 @@ The external power supply used to powered the motors at 4.5V was the Philmore Mu
 
 **Arduino UNO**
 
+The entire embedded system was implemented using the Arduino IDE and Arduino UNO board.
+
+![](https://images-na.ssl-images-amazon.com/images/I/51-rsyPvHOL.jpg)
