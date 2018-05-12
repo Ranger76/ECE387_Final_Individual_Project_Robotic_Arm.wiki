@@ -6,7 +6,7 @@
 
 **Standard Servo Motor**
 
-The standard servo motor to control the gripping mechanism is the Parallax Standard Servo.
+The standard servo motor used to control the gripping mechanism was the Parallax Standard Servo.
 
 ![](https://www.parallax.com/sites/default/files/styles/mid-sized-product/public/900-00005.png?itok=CG98Iear)
 
@@ -18,7 +18,9 @@ The high-torque servo motor used to control the rotation of the main arms of the
 
 **Continuous Rotation Servo Motor**
 
-The continuous servo motor used to control the rotation of the 
+The continuous servo motor used to control the rotation of the base platform of the robotic arm was the Parallax Continuous Rotation Servo.
+
+![](https://www.parallax.com/sites/default/files/styles/mid-sized-product/public/900-00008.png?itok=ivl060qw)
 
 **Robotic Arm Structure**
 
