@@ -18,4 +18,4 @@ The output pins (i.e. pins 6, 9, 10, and 11) was connected to the input signal p
 
 Note: It was ensured that the Arduino and 4.5V power supply shared a common ground.
 
-![](https://github.com/Ranger76/ECE387_Final_Individual_Project_Robotic_Arm/blob/master/ECE%20387%20B%20-%20Final%20Individual%20Project%20Flex%20Sensor%20Module%20Circuit%20Diagam_bb.png?raw=true)
+![](https://github.com/Ranger76/ECE387_Final_Individual_Project_Robotic_Arm/blob/master/ECE%20387%20B%20-%20Final%20Individual%20Project%20Flex%20Sensor%20Module%20Circuit%20Diagam_new_bb.png?raw=true)
