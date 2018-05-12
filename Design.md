@@ -4,7 +4,7 @@
 
 Essentially, the design of the system is to use the Arduino UNO board input pins to read the voltage across the flex sensor as the flex sensor is bent to various angles. The value read will then be used to determine the appropriate signals to the be sent to the servo motors. The signal sent will determine the appropriate actuation of the servo motors.
 
-Two of the flex sensors are used to each control a high torque motor that is capable of carrying higher loads than standard servo motors. These servos are connected to the main parts of the arm to support the heavier torque seen at this connection. One of flex sensor is assigned to control a gripping mechanism to enable gripping. The final flex sensor was used to control the rotation of the base platform that the robotic arm rests on.
+Two of the flex sensors are used to each control a high torque motor that is capable of carrying higher loads than standard servo motors. These servos are connected to the main parts of the arm to support the heavier torque seen at this connection. One of flex sensor is assigned to control a gripping mechanism to enable gripping. Another flex sensor was used to control the rotation of the base platform that the robotic arm rests on. The final flex sensor was used to reverse the direction of rotation of each servo motor.
 
 Note: The standard servo library and functions on the Arduino Library was used to varied the speed of the brushless motor.
 
